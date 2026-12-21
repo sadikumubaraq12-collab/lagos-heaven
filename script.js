@@ -1,5 +1,6 @@
 // 1. Header & Navigation
 const nav = document.querySelector("nav");
+
 nav.innerHTML = `
   <a href="#hero" id="logo">
     <img src="images/edited.jpg" alt="Crestline Estates" onerror="this.style.display='none'">
